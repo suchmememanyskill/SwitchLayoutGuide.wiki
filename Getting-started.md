@@ -1,8 +1,8 @@
 You'll need some programs to make editing possible:
-- [Sarctool] (link for sarctool)
-- [WexOs's Toolbox] (link for WexOs's Toolbox)
-- A 5.1 ResidenMenu.szs (You can find one in the qcean discord) (link to qcean discord)
-- A bat script for packing the theme back up
+- [Sarctool](https://github.com/aboood40091/SARC-Tool/releases)
+- [WexOs's Toolbox](http://avsys.xyz/upload/files/Wexos%27s%20Toolbox%20v1.0.2.0.zip)
+- A 5.1 ResidenMenu.szs. You can find one in the [qcean discord](https://discord.gg/gnYpGjk)
+- A bat script for packing the theme back up [found here](https://suchmememanyskill.github.io/files/makeszs.bat)
 
 After downloading all of these programs do the following:
 1. Make a new folder called Sarctool and extract the sarctool zip into this folder
@@ -17,3 +17,5 @@ Now the folder layout should be set, continuing with opening the ResidenMenu.szs
 5. Inside this window, navigate to the ResidenMenu folder, inside this folder navigate to the blyt folder and open RdtBase.blyt
 
 Now the layout config should open up
+
+Continue with [Editing Layout](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/Editing-Layout)

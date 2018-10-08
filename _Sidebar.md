@@ -12,4 +12,4 @@
 
 ----------
 
-[What if i'm on 6.0?](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i'm-on-6.0)
+[What if i have a 6.0 switch](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i-have-a-6.0-switch)

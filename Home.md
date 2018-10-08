@@ -9,6 +9,6 @@ If you're instead looking to make background themes, you can follow [this guide]
 
 Continue to [Getting Started](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/Getting-started) to get started with the layout making
 
-If you're on 6.0 and really want switch layouts, you can use the 5.1 qlaunch, more info in ["What if i'm on 6.0?"](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i'm-on-6.0)
+If you're on 6.0 and really want switch layouts, you can use the 5.1 qlaunch, more info in ["What if i have a 6.0 switch"](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i-have-a-6.0-switch)
 
 This guide has been written by Such Meme, Many Skill, with the help of Dennieh

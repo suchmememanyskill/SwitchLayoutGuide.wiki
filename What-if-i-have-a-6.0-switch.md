@@ -1,1 +1,1 @@
-(WIP)
+Ask someone in the qlaunch discord to get you a 5.1 qlaunch zip, and replace ResidentMenu.szs (and common.szs for a background) in this zip. Then put the entire 0100000000001000 folder inside your titles folder, and hopefully it should work

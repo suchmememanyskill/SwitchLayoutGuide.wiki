@@ -5,8 +5,10 @@ A quick things before you start:
 - You need some basic feel for working with xy coordinates
 - You have to keep in mind making layouts is very early stage
 
-If you're instead looking to make background themes, you can follow this guide (link to exelix's guide)
+If you're instead looking to make background themes, you can follow [this guide](https://gbatemp.net/threads/release-tutorial-switch-theme-injector-easily-make-custom-themes.519036/)
 
-Continue to Getting Started(link) to get started with the layout making
+Continue to [Getting Started](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/Getting-started) to get started with the layout making
 
-If you're on 6.0 and really want switch layouts, you can use the 5.1 qlaunch, more info in "What if i'm on 6.0?"(link)
+If you're on 6.0 and really want switch layouts, you can use the 5.1 qlaunch, more info in ["What if i'm on 6.0?"](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i'm-on-6.0)
+
+This guide has been written by Such Meme, Many Skill, with the help of Dennieh

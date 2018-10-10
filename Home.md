@@ -1,7 +1,7 @@
 Welcome to the switch layout editing guide
 
 A quick things before you start:
-- You need to be on 5.1 for this to work
+- You need to be on version 5.1 for this to work
 - You need some basic feel for working with xy coordinates
 - You have to keep in mind making layouts is in a very early stage
 

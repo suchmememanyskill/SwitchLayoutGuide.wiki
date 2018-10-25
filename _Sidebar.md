@@ -12,4 +12,4 @@
 
 ----------
 
-[What if i have a 6.0 switch](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i-have-a-6.0-switch)
+[Using 5.1 QLaunch (outdated)](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i-have-a-6.0-switch)

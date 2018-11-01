@@ -11,4 +11,4 @@ Continue to [Getting Started](https://github.com/suchmememanyskill/SwitchLayoutG
 
 ~~If you're on 6.0 and really want switch layouts, you can use the 5.1 qlaunch, more info in ["What if i have a 6.0 switch"](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/What-if-i-have-a-6.0-switch)~~ outdated, please remove
 
-This guide has been written by Such Meme, Many Skill, with the "help" of Dennieh
+This guide has been written by Such Meme, Many Skill, with the help of Dennieh

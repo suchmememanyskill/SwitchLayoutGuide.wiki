@@ -8,8 +8,6 @@
 
 [Meaning of Elements](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/Meaning-of-Elements)
 
-[All the Elements](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/All-the-single-ladies)
-
 [Packing the layout back up](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/Packing-the-layout-back-up)
 
 ----------

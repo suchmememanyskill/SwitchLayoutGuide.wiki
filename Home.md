@@ -1,11 +1,10 @@
 Welcome to the switch layout editing guide
 
 A quick things before you start:
-- You need to be on version 5.1 for this to work
 - You need some basic feel for working with xy coordinates
 - You have to keep in mind making layouts is in a very early stage
 
-If you're instead looking to make background themes, you can follow [this guide](https://gbatemp.net/threads/release-tutorial-switch-theme-injector-easily-make-custom-themes.519036/)
+If you're instead looking to make background themes, you can follow [this guide](https://github.com/suchmememanyskill/SwitchThemeGuide/wiki)
 
 Continue to [Getting Started](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki/Getting-started) to get started with the layout making
 

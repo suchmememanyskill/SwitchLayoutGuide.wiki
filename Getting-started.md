@@ -1,4 +1,4 @@
-You'll need some programs to make editing possible:
+You'll need some programs and files to make editing possible:
 - [Sarctool](https://github.com/aboood40091/SARC-Tool/releases)
 - [Wexos's Toolbox](https://cdn.discordapp.com/attachments/491700344691097645/509442969884033025/WexosF.zip)
 - A 5.x or 6.x ResidentMenu.szs. You can dump them yourself [here](https://github.com/exelix11/SwitchThemeInjector/blob/master/DumpingFiles.md)

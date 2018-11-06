@@ -1,9 +1,8 @@
 You'll need some programs to make editing possible:
 - [Sarctool](https://github.com/aboood40091/SARC-Tool/releases)
-- [Wexos's Toolbox](http://avsys.xyz/upload/files/Wexos%27s%20Toolbox%20v1.0.2.0.zip)
-- A 5.1 ResidentMenu.szs. You can find one in the [qcean discord](https://discord.gg/gnYpGjk)
+- [Wexos's Toolbox](https://cdn.discordapp.com/attachments/491700344691097645/509442969884033025/WexosF.zip)
+- A 5.x or 6.x ResidentMenu.szs. You can dump them yourself [here](https://github.com/exelix11/SwitchThemeInjector/blob/master/DumpingFiles.md)
 - A bat script for packing the theme back up [found here](https://suchmememanyskill.github.io/files/makeszs.bat)
-- A version 5.1 switch
 
 After downloading all of these programs do the following:
 1. Make a new folder called Sarctool and extract the sarctool zip into this folder

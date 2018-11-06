@@ -1,1 +1,0 @@
-There are some ways to get 5.1 residentmenu's to work on 6.0, these are quite complicated, ask in the qcean discord for more info

@@ -14,7 +14,7 @@ Now the folder layout should be set, continuing with opening the ResidentMenu.sz
 2. This should create a new folder called ResidentMenu, you'll need this in a bit
 3. Open up Wexos's Toolbox in the Wexos folder
 4. Inside Wexos's Toolbox navigate to File > Open. A new window should pop up
-5. Inside this window, navigate to the ResidentMenu folder, inside this folder navigate to the blyt folder and open RdtBase.bflyt
+5. Inside this window, navigate to the ResidentMenu folder, inside this folder navigate to the bflyt folder and open RdtBase.bflyt
 
 Now the layout config should open up
 
